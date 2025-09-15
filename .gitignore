@@ -1,0 +1,6 @@
+# Ignore sensitive files
+php/connect.php
+uploads/
+*.log
+node_modules/
+vendor/

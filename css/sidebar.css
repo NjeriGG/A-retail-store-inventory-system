@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.sidebar {
+  height: 100vh;
+  width: 250px;
+  background-color: #1a1a1a;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  padding-top: 20px;
+  transition: 0.3s ease;
+}
+
+.sidebar .logo {
+  color: #f1f1f1;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar a,
+.sidebar button.dropdown-btn {
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #f1f1f1;
+  display: block;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+  background-color: #333;
+}
+
+.sidebar i {
+  margin-right: 10px;
+}
+
+.dropdown-container {
+  display: none;
+  background-color: #2a2a2a;
+  padding-left: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 0;
+    overflow: hidden;
+  }
+  
+  .sidebar.open {
+    width: 250px;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  body {
+    padding-left: 0;
+  }
+}

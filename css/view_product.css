@@ -1,0 +1,257 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f5f5;
+  padding: 40px;
+}
+
+.view-container {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+thead {
+  background: #f8f9fa;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+thead th {
+  border-bottom: 2px solid #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 12px;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #34495e;
+}
+.search-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.search-container input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 180px;
+}
+
+.search-container button {
+  padding: 8px 12px;
+  font-size: 14px;
+  background-color: #6b7280; /* neutral gray instead of bright red */
+  color: white;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.search-container button:hover {
+  background-color: #4b5563; /* darker gray on hover */
+  border-color: #374151;
+  transform: translateY(-1px);
+}
+.edit-btn, .delete-btn {
+  padding: 6px 12px; /* Reduced padding to make buttons smaller */
+  font-size: 12px; /* Slightly smaller font size */
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 12px; /* Increased margin for better separation */
+  color: white;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block; /* Ensure proper block display */
+  min-width: 60px; /* Reduced minimum width for smaller buttons */
+  text-align: center; /* Center text in buttons */
+}
+
+/* Remove margin from last button to prevent extra spacing */
+.delete-btn {
+  margin-right: 0;
+}
+
+/* Ensure actions column has enough width */
+td:last-child {
+  min-width: 200px; /* Ensure actions column is wide enough */
+  white-space: nowrap; /* Prevent text wrapping in actions */
+}
+
+/* Better table layout */
+table {
+  table-layout: fixed; /* Fixed table layout for consistent column widths */
+  width: 100%; /* Ensure table takes full width */
+}
+
+/* Ensure description column has enough space */
+td:nth-child(7) { /* Description column */
+  min-width: 150px; /* Minimum width for description */
+  word-wrap: break-word; /* Allow text to wrap */
+  white-space: normal; /* Allow normal text wrapping */
+}
+
+/* Actions column specific styling */
+th:last-child, td:last-child {
+  width: 180px; /* Reduced width since buttons are smaller */
+  text-align: center; /* Center the actions */
+}
+
+/* Button container styling */
+.actions-container {
+  display: flex;
+  gap: 12px; /* Consistent gap between buttons */
+  justify-content: center; /* Center the buttons */
+  align-items: center;
+  padding: 4px 0; /* Add some vertical padding */
+}
+
+/* Ensure buttons don't shrink */
+.edit-btn, .delete-btn {
+  flex-shrink: 0; /* Prevent buttons from shrinking */
+  max-width: 70px; /* Maximum width to prevent overflow */
+  overflow: hidden; /* Hide any text overflow */
+  text-overflow: ellipsis; /* Show ellipsis for long text */
+}
+
+/* Make the actions container more compact */
+.actions-container {
+  display: flex;
+  gap: 8px; /* Reduced gap for more compact layout */
+  justify-content: center; /* Center the buttons */
+  align-items: center;
+  padding: 2px 0; /* Reduced vertical padding */
+  width: 100%; /* Ensure container takes full width of cell */
+}
+
+.edit-btn {
+  background-color: #6b7280; /* neutral gray */
+  border-color: #4b5563;
+}
+
+.edit-btn:hover {
+  background-color: #4b5563; /* darker gray on hover */
+  border-color: #374151;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.delete-btn {
+  background-color: #9ca3af; /* light neutral gray */
+  border-color: #6b7280;
+}
+
+.delete-btn:hover {
+  background-color: #6b7280; /* darker neutral gray on hover */
+  border-color: #4b5563;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+h3 {
+  margin-top: 30px;
+  color: #2c3e50;
+}
+
+#toggleAddForm {
+  background-color: #6b7280; /* neutral gray instead of bright red */
+  color: white;
+  border: 1px solid #4b5563;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+#toggleAddForm:hover {
+  background-color: #4b5563; /* darker gray on hover */
+  border-color: #374151;
+  transform: translateY(-1px);
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-row input {
+  flex: 1 1 160px;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-row button[type="submit"] {
+  padding: 10px 15px;
+  background-color: #6b7280; /* neutral gray instead of bright red */
+  color: white;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.form-row button[type="submit"]:hover {
+  background-color: #4b5563; /* darker gray on hover */
+  border-color: #374151;
+  transform: translateY(-1px);
+}
